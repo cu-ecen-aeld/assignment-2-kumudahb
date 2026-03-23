@@ -1,0 +1,1 @@
+writer: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=943d3288a3c1d3782c02316d776f1d4bb6428156, for GNU/Linux 3.7.0, not stripped
